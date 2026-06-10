@@ -21,7 +21,7 @@ proxies:
     ports: "20000-40000"
     password: "2968752xi6sklres"
     obfs: salamander
-    obfs-password: "tz94ep3lr27exd5t"
+    obfs-password: "qiuyutong945"
     sni: "toxqiu.ccwu.cc"
     up: 100
     down: 500
