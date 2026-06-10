@@ -12,7 +12,7 @@ proxies:
     client-fingerprint: chrome
     reality-opts:
       public-key: "W6uOVezlsj4taeKD70l7JEn2FkgVPkkmytaXPh-9bVo"
-      short-id: ""
+      short-id: "2f"
 
   - name: "AWS-Tokyo-HY2"
     type: hysteria2
