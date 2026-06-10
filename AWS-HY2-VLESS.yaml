@@ -1,0 +1,39 @@
+proxies:
+  - name: "AWS-Tokyo-VLESS"
+    type: vless
+    server: 18.181.207.43
+    port: 443
+    uuid: "36f2d5ca-7bed-4d4b-91e8-6f5621a1cb13"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.microsoft.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "W6uOVezlsj4taeKD70l7JEn2FkgVPkkmytaXPh-9bVo"
+      short-id: ""
+
+  - name: "AWS-Tokyo-HY2"
+    type: hysteria2
+    server: 18.181.207.43
+    port: 20000
+    ports: "20000-40000"
+    password: "2968752xi6sklres"
+    obfs: salamander
+    obfs-password: "tz94ep3lr27exd5t"
+    sni: "toxqiu.ccwu.cc"
+    up: 100
+    down: 500
+    alpn:
+      - h3
+
+proxy-groups:
+  - name: "🚀 节点选择"
+    type: select
+    proxies:
+      - "AWS-Tokyo-HY2"
+      - "AWS-Tokyo-VLESS"
+
+rules:
+  - MATCH,🚀 节点选择
